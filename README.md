@@ -76,8 +76,7 @@ Most "free tools" lists are assembled from other lists. This one is not. A tool 
 - [PairDrop](https://pairdrop.net) - Sends files between two nearby devices straight from the browser — no account, no install. [Our test](https://mokhames.com/en/articles/pairdrop/)
 - [Wormhole](https://wormhole.app) - Encrypted big-file sharing through a single link; we sent a 34.6 MB file with it. [Our test](https://mokhames.com/en/articles/wormhole/)
 - [VirusTotal](https://virustotal.com) - Scans files and URLs with 60+ antivirus engines at once; in our test 65 of 67 engines flagged the sample file. [Our test](https://mokhames.com/en/articles/virustotal/)
-- [Excalidraw](https://excalidraw.com) - Free, open-source virtual whiteboard; we typed one sentence and it turned it into a diagram. [Our test](https://mokhames.com/en/articles/excalidraw/)
-- 
+- [Excalidraw](https://excalidraw.com) - Free, open-source virtual whiteboard; we typed one sentence and it turned it into a diagram. [Our test](https://mokhames.com/en/articles/excalidraw/- 
 
 ## Developer Tools
 
